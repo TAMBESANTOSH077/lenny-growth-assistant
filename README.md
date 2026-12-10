@@ -8,6 +8,8 @@ A deployable RAG-style assistant for Lenny's Podcast transcripts, with:
 - graceful retrieval-only fallback
 - Streamlit Community Cloud deployment
 
+
+
 > **Assignment alignment:** The supplied assessment asks for FastAPI + PostgreSQL + an agent layer + a frontend artifact viewer. This implementation intentionally uses Streamlit to get a reliable public demo live quickly. In the handoff, describe this as the demo vertical slice and explicitly call out the architecture path to the full FastAPI/Postgres version.
 
 ## Run locally
